@@ -16,7 +16,7 @@ using System.Reflection;
     "ty 1-10, always with exactly one solution. Includes solving, validation, hints a" +
     "nd board formatting."))]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.2.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.2.0+bc08e9a8a3ba1a43edfcb8f3520c0920201b9ebb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.2.0+aac3c4794c09413db884a3090d83f3271589ef66")]
 [assembly: System.Reflection.AssemblyProductAttribute("EndlessSudoku")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EndlessSudoku")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.2.0.0")]
